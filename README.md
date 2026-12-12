@@ -101,15 +101,17 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 <img width="1249" height="1600" alt="image" src="https://github.com/user-attachments/assets/ff8cc785-9933-4684-bdd1-590b17f8103b" />
 
-<img width="1117" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f8b8abf-1519-4340-9805-77f0515e9790" />
 
+<img width="1205" height="1600" alt="image" src="https://github.com/user-attachments/assets/449ee487-a1c3-4262-b40d-9fceb54209ee" />
 
 ### B. Load characteristics (IL vs VL)
 
 
 <img width="1220" height="1600" alt="image" src="https://github.com/user-attachments/assets/00055df4-22d8-4164-b141-121531c8a921" />
 
-<img width="1205" height="1600" alt="image" src="https://github.com/user-attachments/assets/449ee487-a1c3-4262-b40d-9fceb54209ee" />
+
+
+<img width="1117" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f8b8abf-1519-4340-9805-77f0515e9790" />
 
 
 ## RESULT
